@@ -1,0 +1,25 @@
+{
+  "hash": "62cfa62f49fc5da600bb09626289731c6a0573c21e01e540b7e292d58e2c675e",
+  "left": {
+    "hash": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33",
+    "left": {
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "filePath": "folder\\f1\\inp1.txt"
+    },
+    "right": {
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "filePath": "folder\\f1\\inp2.txt"
+    }
+  },
+  "right": {
+    "hash": "3b7546ed79e3e5a7907381b093c5a182cbf364c5dd0443dfa956c8cca271cc33",
+    "left": {
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "filePath": "folder\\f1\\inp3.txt"
+    },
+    "right": {
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "filePath": "folder\\f2\\inp4.txt"
+    }
+  }
+}
